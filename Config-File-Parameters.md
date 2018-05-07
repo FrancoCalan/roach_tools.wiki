@@ -1,7 +1,7 @@
 # Basic Parameters
 
-| Parameter | Data Type | Description | Examples|
-|-----------|-----------|-------------|---------|
+| Parameter | Data Type | Description | Example|
+|-----------|-----------|-------------|--------|
 
 # Snapshot parameters
 
