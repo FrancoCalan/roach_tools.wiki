@@ -1,0 +1,7 @@
+Welcome to the roach_tools wiki!
+
+roach_tools is part Calan Digital, digital group of the Milimeter-Wave Laboratory (University of Chile). For more complete information about of platform we have developed check the group wiki:
+
+https://sites.google.com/site/calandigital/
+
+In this wiki we'll focus solely in information for the roach_tool package.
