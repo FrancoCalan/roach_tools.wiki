@@ -29,4 +29,4 @@
 
 ### Spectrometer Information Dictionary (spec_info)
 
-# Kestfilt Parameters
+# ADC Sync Parameters
