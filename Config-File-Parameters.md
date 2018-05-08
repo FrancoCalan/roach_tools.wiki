@@ -27,6 +27,6 @@
 | dBFS_const  | Integer    | Offset to scale the spectra power to [dBFS](https://en.wikipedia.org/wiki/DBFS) | 81   | 
 | spec_info   | Dictionary | Information of the brams containing the spectral power data. See below | See below     |
 
-## Spectrometer Information Dictionary (spec_info)
+### Spectrometer Information Dictionary (spec_info)
 
 # Kestfilt Parameters
