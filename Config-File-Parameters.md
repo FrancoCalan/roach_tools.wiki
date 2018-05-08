@@ -12,7 +12,7 @@
 | reset_regs | List      |  Names of the registers to reset (->1->0) at startup.        | ['cnt_rst']        |
 | bw         | Integer   | Bandwidth used for plotting/simulation purposes              | 1000               |
 
-# Snapshot parameters
+# Snapshot Parameters
 
 | Parameter    | Data Type | Description                                 | Example                  |
 |--------------|-----------|---------------------------------------------|--------------------------|
