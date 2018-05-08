@@ -4,7 +4,6 @@
 +-----------+-----------+--------------------------+--------+
 | simulated | Boolean   | True: run in simulation\ | True   |
 |           |           | False: run in real ROACH |        |
-+-----------+-----------+--------------------------+--------+
 
 # Snapshot parameters
 
