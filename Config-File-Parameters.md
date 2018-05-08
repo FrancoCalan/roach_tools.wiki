@@ -21,4 +21,10 @@
 
 # Spectrometer Parameters
 
+
+| Parameter    | Data Type | Description                                                        | Example           |
+|--------------|-----------|--------------------------------------------------------------------|-------------------|
+| plot_titles  | List      | Titles for the plots (the number must match with spectra to plot) | ['ZDOK0', 'ZDOK1'] |
+| dBFS_const   | Integer   | Offset to scale the spectra power to [dBFS](https://en.wikipedia.org/wiki/DBFS) | 81   | 
+
 # Kestfilt Parameters
