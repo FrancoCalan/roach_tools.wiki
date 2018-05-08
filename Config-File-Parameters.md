@@ -1,11 +1,12 @@
 # Basic Parameters
 
-| Parameter  | Data Type | Description                                               | Example        |
-|------------|-----------|-----------------------------------------------------------|----------------|
-| simulated  | Boolean   | True: run in simulation <br/>False: run in real ROACH | `True`         |
-| roach_ip   | String    | ROACH IP address in the local network                     | '192.168.1.11' |
-| roach_port | Integer   | KATCP port for ROACH communication                        | 7147           |
-
+| Parameter  | Data Type | Description                                                  | Example        |
+|------------|-----------|--------------------------------------------------------------|----------------|
+| simulated  | Boolean   | True: run in simulation <br/>False: run in real ROACH        | True           |
+| roach_ip   | String    | ROACH IP address in the local network                        | '192.168.1.11' |
+| roach_port | Integer   | KATCP port for ROACH communication                           | 7147           |
+| upload     | Boolean   | True: upload .bof/bof.gz model into ROACH <br> False: do not | False          |
+| program    | Boolean   | True: program FPGA with the .bof model <br> True: do not     | False          |
 
 # Snapshot parameters
 
