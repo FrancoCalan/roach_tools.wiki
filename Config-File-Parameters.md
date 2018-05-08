@@ -2,8 +2,7 @@
 
 | Parameter | Data Type | Description                   | Example|
 |-----------|-----------|-------------------------------|--------|
-| simulated | Boolean   | True: run in simulation <\br> | True   |
-|           |           | False: run in real ROACH      |        |
+| simulated | Boolean   | True: run in simulation <\br>False: run in real ROACH | True   |
 
 
 # Snapshot parameters
