@@ -8,6 +8,7 @@
 | upload     | Boolean   | True: upload .bof/bof.gz model into ROACH <br>False: do not  | False              |
 | program    | Boolean   | True: program FPGA with the .bof model <br>False: do not     | False              |
 | boffile    | String    | Filepath of the .bof to upload/program                       | 'folder/model.bof' |
+| set_regs   | List      | Dictionaries with the name and the value of the register to set at startup. | |
 
 # Snapshot parameters
 
