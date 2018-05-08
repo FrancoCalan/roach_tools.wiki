@@ -5,8 +5,8 @@
 | simulated  | Boolean   | True: run in simulation <br/>False: run in real ROACH        | True               |
 | roach_ip   | String    | ROACH IP address in the local network                        | '192.168.1.11'     |
 | roach_port | Integer   | KATCP port for ROACH communication                           | 7147               |
-| upload     | Boolean   | True: upload .bof/bof.gz model into ROACH 
-                           <br> False: do not | False              |
+| upload     | Boolean   | True: upload .bof/bof.gz model into ROACH False: do not<br> | False              |
+| | asd | |
 | program    | Boolean   | True: program FPGA with the .bof model <br> True: do not     | False              |
 | boffile    | String    | Filepath of the .bof to upload/program                       | 'folder/model.bof' |
 | 
