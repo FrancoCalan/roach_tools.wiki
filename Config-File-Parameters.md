@@ -4,7 +4,7 @@
 |------------|-----------|--------------------------------------------------------------|--------------------|
 | simulated  | Boolean   | True: run in simulation <br/>False: run in real ROACH        | True               |
 | roach_ip   | String    | ROACH IP address in the local network                        | '192.168.1.11'     |
-| roach_port | Integer   | KATCP port for ROACH communication                           | 7147               |
+| roach_port | Integer   | TCP port for ROACH communication                             | 7147               |
 | upload     | Boolean   | True: upload .bof/bof.gz model into ROACH <br>False: do not  | False              |
 | program    | Boolean   | True: program FPGA with the .bof model <br>False: do not     | False              |
 | boffile    | String    | Filepath of the .bof to upload/program                       | 'folder/model.bof' |
@@ -48,4 +48,11 @@ spec_info = {'addr_width'   : 9,
               ['dout1_0', 'dout1_1', 'dout1_2', 'dout1_3']]}
 ```
 
-# ADC Sync Parameters
+# ADC Synchronator Parameters
+
+| Parameter   | Data Type | Description                                                    | Example        |
+|-------------|-----------|----------------------------------------------------------------|----------------|
+| source_ip   | String    | Test source IP address                                         | '192.168.1.34' |
+| source_port | Integer   | TCP port for source communication                              | 5023           |
+| sync_freq   | Integer   | Frequency in MHz to set the source for the ADC synchronization | 10             |
+| sync_power  | Integer   | Power in dBm to set the source for the ADC synchronization     | 0              |
