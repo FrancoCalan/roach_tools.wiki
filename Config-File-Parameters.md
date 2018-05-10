@@ -61,10 +61,10 @@ spec_info = {'addr_width'   : 9,
 
 | Parameter      | Data Type  | Description | Example |
 |----------------|------------|-------------|---------|
-| conv_info_chnl | Dictionary | Information of the brams containing the convergence data for a single channel | [See below]() |
-| conv_info_max  | Dictionary | Information of the bram containing the convergence data for the maximum power channel | [See below]() |
-| conv_info_mean | Dictionary | Information of the bram containing the convergence data for the mean power of all channels | [See below]() |
-| inst_chnl_info | Dictionary | Information of the brams containing the stability data of the filter | (See below)[] |
+| conv_info_chnl | Dictionary | Information of the brams containing the convergence data for a single channel | [See below](https://github.com/FrancoCalan/roach_tools/wiki/Config-File-Parameters#conv_info_chnl-example) |
+| conv_info_max  | Dictionary | Information of the bram containing the convergence data for the maximum power channel | [See below](https://github.com/FrancoCalan/roach_tools/wiki/Config-File-Parameters#conv_info_max-example) |
+| conv_info_mean | Dictionary | Information of the bram containing the convergence data for the mean power of all channels | [See below](https://github.com/FrancoCalan/roach_tools/wiki/Config-File-Parameters#conv_info_mean-example) |
+| inst_chnl_info | Dictionary | Information of the brams containing the stability data of the filter | [See below](https://github.com/FrancoCalan/roach_tools/wiki/Config-File-Parameters#inst_chnl_info-example) |
 
 ### conv_info_chnl example
 ``` python
