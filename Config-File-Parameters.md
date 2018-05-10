@@ -25,7 +25,7 @@
 |-------------|------------|-------------------------------------------------------------------|--------------------|
 | plot_titles | List       | Titles for the plots (the number must match with spectra to plot) | ['ZDOK0', 'ZDOK1'] |
 | dBFS_const  | Integer    | Offset to scale the spectra power to [dBFS](https://en.wikipedia.org/wiki/DBFS) | 81   | 
-| spec_info   | Dictionary | Information of the brams containing the spectral power data. See below | See below     |
+| spec_info   | Dictionary | Information of the brams containing the spectral power data. [See below](https://github.com/FrancoCalan/roach_tools/wiki/Config-File-Parameters#spectrometer-information-dictionary-spec_info) | [See below](https://github.com/FrancoCalan/roach_tools/wiki/Config-File-Parameters#spectrometer-information-dictionary-spec_info) |
 
 ### Spectrometer Information Dictionary (spec_info)
 The spec_info parameter must be a dictionary with the information of the brams containing the spectra data. The dictionary format is the same as for the CalanFpga's get_bram_list2d_data() function:
