@@ -74,7 +74,7 @@ conv_info_chnl = {'addr_width' : 10,
                   'bram_list'  : ['dout_chnl_real2', 'dout_chnl_imag2']}
 ```
 
-## conv_info_max example
+### conv_info_max example
 ``` python
 conv_info_max  = {'addr_width' : 10,
                   'data_width' : 64,
@@ -82,7 +82,7 @@ conv_info_max  = {'addr_width' : 10,
                   'bram_name'  : 'dout_chnl_max'}
 ```
 
-## conv_info_mean example
+### conv_info_mean example
 ``` python
 conv_info_mean = {'addr_width' : 10,
                   'data_width' : 64,
@@ -90,7 +90,7 @@ conv_info_mean = {'addr_width' : 10,
                   'bram_name'  : 'dout_chnl_mean'}
 ```
 
-## inst_chnl_info example
+### inst_chnl_info example
 ``` python
 inst_chnl_info = {'addr_width'   : 10,
                   'data_width'   : 32,
