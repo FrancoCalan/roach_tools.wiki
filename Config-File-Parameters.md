@@ -28,5 +28,13 @@
 | spec_info   | Dictionary | Information of the brams containing the spectral power data. See below | See below     |
 
 ### Spectrometer Information Dictionary (spec_info)
+The spec_info parameter must be a dictionary with the information of the brams containing the spectra data. The dictionary format is the same as for the CalanFpga's get_bram_list2d_data() function:
+
+| Key           | Value Data Type    | Value Description           | Example |
+|---------------|--------------------|-----------------------------|---------|
+| 'addr_width'  | Integer            | brams address width in bits | 9       |
+| 'data_width'  | Integer            | brams data width in bits    | 64      |
+| 'data_type    | String             | brams data type in [struct](https://docs.python.org/2/library/struct.html#format-characters) format | 'Q' |
+| 'bram_list2d' | List               | List of list of bram names in model. Inner list correspond to interleaved data from same spectrum | [['dout0_0', 'dout0_1', 'dout0_2', 'dout0_3'], ['dout1_0', 'dout1_1', 'dout1_2', 'dout1_3']] |
 
 # ADC Sync Parameters
