@@ -66,7 +66,7 @@ spec_info = {'addr_width'   : 9,
 | conv_info_mean | Dictionary | Information of the bram containing the convergence data for the mean power of all channels | [See below]() |
 | inst_chnl_info | Dictionary | Information of the brams containing the stability data of the filter | (See below)[] |
 
-## conv_info_chnl example
+### conv_info_chnl example
 ``` python
 conv_info_chnl = {'addr_width' : 10,
                   'data_width' : 32,
