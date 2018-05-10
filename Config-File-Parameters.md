@@ -40,12 +40,12 @@ The spec_info parameter must be a dictionary with the information of the brams c
 All the information should be contain in a single dictionary, so the spec_info parameter should look like this in the config file:
 
 ```python
-spec_info   = {'addr_width'   : 9,
-               'data_width'   : 64,
-               'data_type'    : 'Q',
-               'bram_list2d'  :
-               [['dout0_0', 'dout0_1', 'dout0_2', 'dout0_3'],
-                ['dout1_0', 'dout1_1', 'dout1_2', 'dout1_3']]}
+spec_info = {'addr_width'   : 9,
+             'data_width'   : 64,
+             'data_type'    : 'Q',
+             'bram_list2d'  :
+             [['dout0_0', 'dout0_1', 'dout0_2', 'dout0_3'],
+              ['dout1_0', 'dout1_1', 'dout1_2', 'dout1_3']]}
 ```
 
 # ADC Sync Parameters
