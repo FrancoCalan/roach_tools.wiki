@@ -16,7 +16,7 @@
 
 | Parameter    | Data Type | Description                                     | Example       |
 |--------------|-----------|-------------------------------------------------|---------------|
-| snapshots    | List      | Information of the snapshot blocks in the model | [See below]() |
+| snapshots    | List      | Information of the snapshot blocks in the model | [See below](https://github.com/FrancoCalan/roach_tools/wiki/Config-File-Parameters#snapshots) |
 | snap_samples | Integer   | Number of samples from the snapshot to plot     | 256           |
 | cal_adcs     | Boolean   | True: calibrate ADCs. False: do not             | True          |             
 
