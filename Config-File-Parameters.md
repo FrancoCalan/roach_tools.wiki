@@ -14,10 +14,25 @@
 
 # Snapshot Parameters
 
-| Parameter    | Data Type | Description                                 | Example                  |
-|--------------|-----------|---------------------------------------------|--------------------------|
-| snapshots    | List      | Names of the snapshot blocks in the model   | ['adcsnap0', 'adcsnap1'] |
-| snap_samples | Integer   | Number of samples from the snapshot to plot | 256                      |
+| Parameter    | Data Type | Description                                     | Example       |
+|--------------|-----------|-------------------------------------------------|---------------|
+| snapshots    | List      | Information of the snapshot blocks in the model | [See below]() |
+| snap_samples | Integer   | Number of samples from the snapshot to plot     | 256           |
+| cal_adcs     | Boolean   | True: calibrate ADCs. False: do not             | True          |             
+
+### Snapshots
+The snapshots parameter is a list with a dictionary containing the snapshot info. The dictionary format is:
+
+| Key   | Value Data Type    | Value Description                                 | Example      |
+|-------|--------------------|---------------------------------------------------|--------------|
+| zdok  | Integer            | ZDOK connection number of the snapshot's ADC      | 1            |
+| names | List               | List of the snapshot names associated to the ZDOK | ['adcsnap0'] |
+
+snapshots parameter example:
+```python
+snapshots = [{'zdok' : 0, 'names' : ['adcsnap0']},
+             {'zdok' : 1, 'names' : ['adcsnap1']}]
+```
 
 # Spectrometer Parameters
 
