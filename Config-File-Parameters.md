@@ -20,7 +20,7 @@
 | snap_samples | Integer   | Number of samples from the snapshot to plot     | 256           |
 | cal_adcs     | Boolean   | True: calibrate* ADCs. False: do not            | True          |
 
-*. Currently the only ADC calibration implemented is the MMCM calibration for the [ASIAA ADC5G](https://casper.berkeley.edu/wiki/ADC1x5000-8) ADCs. Use False for any other case.
+*. Currently the only calibration implemented is the MMCM calibration for the [ASIAA ADC5G](https://casper.berkeley.edu/wiki/ADC1x5000-8) ADCs. Use False for any other case.
 
 ### Snapshots
 The snapshots parameter is a list with a dictionary containing the snapshot info. The dictionary format is:
