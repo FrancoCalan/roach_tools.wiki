@@ -51,7 +51,7 @@ The spec_info parameter must be a dictionary with the information of the brams c
 |---------------|--------------------|-----------------------------|---------|
 | 'addr_width'  | Integer            | brams address width in bits | 9       |
 | 'data_width'  | Integer            | brams data width in bits    | 64      |
-| 'sign_type    | String             | brams sign type: u: unsigned, i: signed | 'i' |
+| 'sign_type'   | String             | brams sign type: u: unsigned, i: signed | 'i' |
 | 'bram_list2d' | List               | List of list of bram names in model. Inner list correspond to interleaved data from same spectrum | [ ['dout0_0', 'dout0_1', 'dout0_2', 'dout0_3'], ['dout1_0', 'dout1_1', 'dout1_2', 'dout1_3'] ] |
 
 All the information should be contain in a single dictionary, so the spec_info parameter should look like this in the config file:
