@@ -1,5 +1,3 @@
-# Table 
-
 # Basic Parameters
 
 | Parameter  | Data Type | Description                                                  | Example            |
