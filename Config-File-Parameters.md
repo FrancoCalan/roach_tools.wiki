@@ -1,9 +1,9 @@
 # Table of Contents
-1. [Basic Parameters](#Basic Parameters)
-2. [Snapshot Parameters](#Snapshot Parameters)
-3. [Spectrometer Parameters](#Spectrometer Parameters)
-4. [ADC Synchronator Parameters](#ADC Synchronator Parameters)
-5. [Kestfilt Parameters](Kestfilt Parameters)
+1. [Basic Parameters]           (https://github.com/FrancoCalan/roach_tools/wiki/Config-File-Parameters#Basic Parameters)
+2. [Snapshot Parameters]        (https://github.com/FrancoCalan/roach_tools/wiki/Config-File-Parameters#Snapshot Parameters)
+3. [Spectrometer Parameters]    (https://github.com/FrancoCalan/roach_tools/wiki/Config-File-Parameters#Spectrometer Parameters)
+4. [ADC Synchronator Parameters](https://github.com/FrancoCalan/roach_tools/wiki/Config-File-Parameters#ADC Synchronator Parameters)
+5. [Kestfilt Parameters]        (https://github.com/FrancoCalan/roach_tools/wiki/Config-File-Parameters#Kestfilt Parameters)
 
 # Basic Parameters
 
