@@ -1,3 +1,10 @@
+# Table of Contents
+1. [Basic Parameters](#Basic Parameters)
+2. [Snapshot Parameters](#Snapshot Parameters)
+3. [Spectrometer Parameters](#Spectrometer Parameters)
+4. [ADC Synchronator Parameters](#ADC Synchronator Parameters)
+5. [Kestfilt Parameters](Kestfilt Parameters)
+
 # Basic Parameters
 
 | Parameter  | Data Type | Description                                                  | Example            |
