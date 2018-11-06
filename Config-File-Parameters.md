@@ -74,7 +74,8 @@ spec_info = {'addr_width'   : 9,
 # ADC Synchronator Parameters
 
 | Parameter     | Data Type  | Description                                        | Example   |
-| 'sync_source' | Dictionary | Information of the source (generator) for the test | See below |
+|---------------|------------|----------------------------------------------------|-----------|
+| 'sync_source' | Dictionary | Information of the source (generator) for the test | [See below](https://github.com/FrancoCalan/roach_tools/wiki/Config-File-Parameters#synchronization-source-information-dictionary-sync_source)|
 
 ### Synchronization Source Information Dictionary (sync_source)
 The sync_source dictionary contains the information to automatically set the source for the synchronization test.
