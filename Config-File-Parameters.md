@@ -27,12 +27,6 @@
 | snapshots    | List      | Snapshot block namesin the model            | ['adcsnap0', 'adcsnap1'] |
 | snap_samples | Integer   | Number of samples from the snapshot to plot | 256                      |
 
-snapshots parameter example:
-```python
-snapshots = [{'zdok' : 0, 'names' : ['adcsnap0']},
-             {'zdok' : 1, 'names' : ['adcsnap1']}]
-```
-
 # Spectrometer Parameters
 
 | Parameter   | Data Type  | Description                                                       | Example            |
@@ -134,3 +128,9 @@ The snapshots_info parameter is a list with a dictionary containing the snapshot
 |-------|--------------------|---------------------------------------------------|--------------|
 | zdok  | Integer            | ZDOK port number of the snapshot's ADC            | 1            |
 | names | List               | List of the snapshot names associated to the ZDOK | ['adcsnap0'] |
+
+snapshots parameter example:
+```python
+snapshots = [{'zdok' : 0, 'names' : ['adcsnap0']},
+             {'zdok' : 1, 'names' : ['adcsnap1']}]
+```
