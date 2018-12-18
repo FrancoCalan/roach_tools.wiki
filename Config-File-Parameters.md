@@ -4,6 +4,7 @@
 3. [Spectrometer Parameters](https://github.com/FrancoCalan/roach_tools/wiki/Config-File-Parameters#spectrometer-parameters)
 4. [ADC Synchronator Parameters](https://github.com/FrancoCalan/roach_tools/wiki/Config-File-Parameters#adc-synchronator-parameters)
 5. [Kestfilt Parameters](https://github.com/FrancoCalan/roach_tools/wiki/Config-File-Parameters#kestfilt-parameters)
+6. [ADC5G Calibration Parameters](https://github.com/FrancoCalan/roach_tools/wiki/Config-File-Parameters#adc5g-calibration-parameters)
 
 # Basic Parameters
 
@@ -21,21 +22,10 @@
 
 # Snapshot Parameters
 
-| Parameter    | Data Type | Description                                     | Example       |
-|--------------|-----------|-------------------------------------------------|---------------|
-| snapshots    | List      | Information of the snapshot blocks in the model | [See below](https://github.com/FrancoCalan/roach_tools/wiki/Config-File-Parameters#snapshots) |
-| snap_samples | Integer   | Number of samples from the snapshot to plot     | 256           |
-| cal_adcs     | Boolean   | True: calibrate ADCs*. False: do not            | True          |
-
-*. Currently the only calibration implemented is the MMCM calibration for the [ASIAA ADC5G](https://casper.berkeley.edu/wiki/ADC1x5000-8) ADCs. Use False for any other case.
-
-### Snapshots
-The snapshots parameter is a list with a dictionary containing the snapshot info. The dictionary format is:
-
-| Key   | Value Data Type    | Value Description                                 | Example      |
-|-------|--------------------|---------------------------------------------------|--------------|
-| zdok  | Integer            | ZDOK port number of the snapshot's ADC            | 1            |
-| names | List               | List of the snapshot names associated to the ZDOK | ['adcsnap0'] |
+| Parameter    | Data Type | Description                                 | Example                  |
+|--------------|-----------|---------------------------------------------|--------------------------|
+| snapshots    | List      | Snapshot block namesin the model            | ['adcsnap0', 'adcsnap1'] |
+| snap_samples | Integer   | Number of samples from the snapshot to plot | 256                      |
 
 snapshots parameter example:
 ```python
@@ -130,3 +120,17 @@ inst_chnl_info = {'addr_width'   : 10,
                   'bram_list2d'  : [['dout_chnl_real0', 'dout_chnl_imag0'],
                                     ['dout_chnl_real1', 'dout_chnl_imag1']]}
 ```
+
+# ADC5G Calibration Parameters
+
+| Parameter      | Data Type | Description                                     | Example       |
+|----------------|-----------|-------------------------------------------------|---------------|
+| snapshots_info | List      | Information of the snapshot blocks in the model | [See below](https://github.com/FrancoCalan/roach_tools/wiki/Config-File-Parameters#snapshots_info) |
+
+### Snapshots_info
+The snapshots_info parameter is a list with a dictionary containing the snapshot info. The dictionary format is:
+
+| Key   | Value Data Type    | Value Description                                 | Example      |
+|-------|--------------------|---------------------------------------------------|--------------|
+| zdok  | Integer            | ZDOK port number of the snapshot's ADC            | 1            |
+| names | List               | List of the snapshot names associated to the ZDOK | ['adcsnap0'] |
