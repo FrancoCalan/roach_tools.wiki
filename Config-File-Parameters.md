@@ -136,7 +136,7 @@ inst_chnl_info = {'addr_width'   : 10,
 * For more information of the calibrations see https://sites.google.com/site/calandigital/home/tutorials/calibrating-and-synchronizing-roach2-adcs
 
 ### Snapshots_info
-The snapshots_info parameter is a list with a dictionary containing the snapshot info. The dictionary format is:
+The snapshots_info parameter is a list with dictionaries containing the snapshot info. The dictionary format is:
 
 | Key   | Value Data Type    | Value Description                                 | Example      |
 |-------|--------------------|---------------------------------------------------|--------------|
