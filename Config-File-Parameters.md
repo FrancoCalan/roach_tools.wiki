@@ -88,10 +88,11 @@ snapshots_info parameter example:
 ```python
 snapshots_info = [{'zdok' : 0, 'names' : ['adcsnap0']},
                   {'zdok' : 1, 'names' : ['adcsnap1']}]
+```
 
 ### Calibration Source Information Dictionary (cal_source)
 The cal_source dictionary contains the information to automatically set the source for the ADC5G calibration.
-```
+
 | Key          | Value Data Type | Description                                          | Example |
 |--------------|-----------------|------------------------------------------------------|---------|
 | 'type'       | String          | Generator type (defines the communication protocol)* | 'visa'  |
@@ -106,9 +107,6 @@ The cal_source dictionary contains the information to automatically set the sour
 | Parameter     | Data Type  | Description                                        | Example   |
 |---------------|------------|----------------------------------------------------|-----------|
 | 'sync_source' | Dictionary | Information of the source (generator) for the test | Same as for (ADC5G calibration)[https://github.com/FrancoCalan/roach_tools/wiki/Config-File-Parameters#calibration-source-information-dictionary-cal_source]|
-
-
-
 
 # Kestfilt Parameters
 
