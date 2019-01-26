@@ -58,6 +58,37 @@ spec_info = {'addr_width'   : 9,
 ```
 The spectra_animator.py script assumes you implement accumulation controlled by an acc_len register, if that is not your case, you'll have to implement your own spectrometer script.
 
+# ADC5G Calibration Parameters
+
+| Parameter      | Data Type | Description                                                  | Example        |
+|----------------|-----------|--------------------------------------------------------------|----------------|
+| snapshots_info | List      | Information of the snapshot blocks in the model              | [See below](https://github.com/FrancoCalan/roach_tools/wiki/Config-File-Parameters#snapshots_info) |
+| do_mmcm        | Boolean   | Perform MMCM calibration*                                    | True           |
+| do_ogp         | Boolean   | Perform OGP calibration                                      | True           |
+| do_inl         | Boolean   | Perform INL calibration                                      | True           |
+| load_ogp       | Boolean   | Load OGP calibration (no needed if do_ogp=True)              | False          |
+| load_mmcm      | Boolean   | Load INL calibration (no needed if do_inl=True)              | False          |
+| plot_snapshots | Boolean   | Plot snaptshots to check calibration                         | True           |
+| plot_spectra   | Boolean   | Plot spectra to check calibration                            | True           |
+| caldir         | String    | Directory where to save calibration files. Created if needed | 'calibrations' |
+| loaddir        | String    | Directory where to search calibration files when loading | 'calibrations_0000-00-00 00:00:00'
+
+* For more information of the calibrations see https://sites.google.com/site/calandigital/home/tutorials/calibrating-and-synchronizing-roach2-adcs
+
+### Snapshots_info
+The snapshots_info parameter is a list with dictionaries containing the snapshot info. The dictionary format is:
+
+| Key   | Value Data Type    | Value Description                                 | Example      |
+|-------|--------------------|---------------------------------------------------|--------------|
+| zdok  | Integer            | ZDOK port number of the snapshot's ADC            | 1            |
+| names | List               | List of the snapshot names associated to the ZDOK | ['adcsnap0'] |
+
+snapshots_info parameter example:
+```python
+snapshots_info = [{'zdok' : 0, 'names' : ['adcsnap0']},
+                  {'zdok' : 1, 'names' : ['adcsnap1']}]
+```
+
 # ADC Synchronator Parameters
 
 | Parameter     | Data Type  | Description                                        | Example   |
@@ -116,35 +147,4 @@ inst_chnl_info = {'addr_width'   : 10,
                   'data_type'    : '>i4',
                   'bram_list2d'  : [['dout_chnl_real0', 'dout_chnl_imag0'],
                                     ['dout_chnl_real1', 'dout_chnl_imag1']]}
-```
-
-# ADC5G Calibration Parameters
-
-| Parameter      | Data Type | Description                                                  | Example        |
-|----------------|-----------|--------------------------------------------------------------|----------------|
-| snapshots_info | List      | Information of the snapshot blocks in the model              | [See below](https://github.com/FrancoCalan/roach_tools/wiki/Config-File-Parameters#snapshots_info) |
-| do_mmcm        | Boolean   | Perform MMCM calibration*                                    | True           |
-| do_ogp         | Boolean   | Perform OGP calibration                                      | True           |
-| do_inl         | Boolean   | Perform INL calibration                                      | True           |
-| load_ogp       | Boolean   | Load OGP calibration (no needed if do_ogp=True)              | False          |
-| load_mmcm      | Boolean   | Load INL calibration (no needed if do_inl=True)              | False          |
-| plot_snapshots | Boolean   | Plot snaptshots to check calibration                         | True           |
-| plot_spectra   | Boolean   | Plot spectra to check calibration                            | True           |
-| caldir         | String    | Directory where to save calibration files. Created if needed | 'calibrations' |
-| loaddir        | String    | Directory where to search calibration files when loading | 'calibrations_0000-00-00 00:00:00'
-
-* For more information of the calibrations see https://sites.google.com/site/calandigital/home/tutorials/calibrating-and-synchronizing-roach2-adcs
-
-### Snapshots_info
-The snapshots_info parameter is a list with dictionaries containing the snapshot info. The dictionary format is:
-
-| Key   | Value Data Type    | Value Description                                 | Example      |
-|-------|--------------------|---------------------------------------------------|--------------|
-| zdok  | Integer            | ZDOK port number of the snapshot's ADC            | 1            |
-| names | List               | List of the snapshot names associated to the ZDOK | ['adcsnap0'] |
-
-snapshots_info parameter example:
-```python
-snapshots_info = [{'zdok' : 0, 'names' : ['adcsnap0']},
-                  {'zdok' : 1, 'names' : ['adcsnap1']}]
 ```
