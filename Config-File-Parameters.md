@@ -121,6 +121,14 @@ The cal_source dictionary contains the information to automatically set the sour
 | 'data_type'   | String             | datatype of spectral data in dram (Numpy format)       | '>u8    |
 | 'n_channels'  | Integer            | Number of channels of each spectrum in the spectrogram | 4096    |
 
+specgram_info parameter example:
+```python
+specgram_info = {'addr_width' : 22,
+                 'word_width' : 128,
+                 'data_type'  : '>i4',
+                 'n_channels' : 4096}
+```
+
 # Kestfilt Parameters
 
 | Parameter      | Data Type  | Description | Example |
