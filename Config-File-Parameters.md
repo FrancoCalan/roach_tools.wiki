@@ -60,18 +60,19 @@ The spectra_animator.py script assumes you implement accumulation controlled by 
 
 # ADC5G Calibration Parameters
 
-| Parameter      | Data Type | Description                                                  | Example        |
-|----------------|-----------|--------------------------------------------------------------|----------------|
-| snapshots_info | List      | Information of the snapshot blocks in the model              | [See below](https://github.com/FrancoCalan/roach_tools/wiki/Config-File-Parameters#snapshots_info) |
-| do_mmcm        | Boolean   | Perform MMCM calibration*                                    | True           |
-| do_ogp         | Boolean   | Perform OGP calibration                                      | True           |
-| do_inl         | Boolean   | Perform INL calibration                                      | True           |
-| load_ogp       | Boolean   | Load OGP calibration (no needed if do_ogp=True)              | False          |
-| load_mmcm      | Boolean   | Load INL calibration (no needed if do_inl=True)              | False          |
-| plot_snapshots | Boolean   | Plot snaptshots to check calibration                         | True           |
-| plot_spectra   | Boolean   | Plot spectra to check calibration                            | True           |
-| caldir         | String    | Directory where to save calibration files. Created if needed | 'calibrations' |
-| loaddir        | String    | Directory where to search calibration files when loading | 'calibrations_0000-00-00 00:00:00'
+| Parameter      | Data Type  | Description                                                  | Example        |
+|----------------|------------|--------------------------------------------------------------|----------------|
+| snapshots_info | List       | Information of the snapshot blocks in the model              | [See below](https://github.com/FrancoCalan/roach_tools/wiki/Config-File-Parameters#snapshots_info) |
+| cal_source     | Dictionary | Information of the source (generator) to generate the calibration tone | [See below](https://github.com/FrancoCalan/roach_tools/wiki/Config-File-Parameters#calibration-source-information-dictionary-cal_source)|
+| do_mmcm        | Boolean    | Perform MMCM calibration*                                    | True           |
+| do_ogp         | Boolean    | Perform OGP calibration                                      | True           |
+| do_inl         | Boolean    | Perform INL calibration                                      | True           |
+| load_ogp       | Boolean    | Load OGP calibration (no needed if do_ogp=True)              | False          |
+| load_mmcm      | Boolean    | Load INL calibration (no needed if do_inl=True)              | False          |
+| plot_snapshots | Boolean    | Plot snaptshots to check calibration                         | True           |
+| plot_spectra   | Boolean    | Plot spectra to check calibration                            | True           |
+| caldir         | String     | Directory where to save calibration files. Created if needed | 'calibrations' |
+| loaddir        | String     | Directory where to search calibration files when loading | 'calibrations_0000-00-00 00:00:00'
 
 * For more information of the calibrations see https://sites.google.com/site/calandigital/home/tutorials/calibrating-and-synchronizing-roach2-adcs
 
@@ -87,25 +88,27 @@ snapshots_info parameter example:
 ```python
 snapshots_info = [{'zdok' : 0, 'names' : ['adcsnap0']},
                   {'zdok' : 1, 'names' : ['adcsnap1']}]
+
+### Calibration Source Information Dictionary (cal_source)
+The cal_source dictionary contains the information to automatically set the source for the ADC5G calibration.
 ```
+| Key          | Value Data Type | Description                                          | Example |
+|--------------|-----------------|------------------------------------------------------|---------|
+| 'type'       | String          | Generator type (defines the communication protocol)* | 'visa'  |
+| 'connection' | String          | Visa connection  information string                  | 'TCPIP::192.168.1.39::INSTR' |
+| 'def_freq'   | Integer         | Frequency in MHz to set the source for the calibration | 10 |
+| 'def_power'  | Integer         | Power in dBm to set the source for the calibration     | -3 |
+
+*. Currently implemented: 'visa' (standard visa protocol), and 'anritsu' protocol.
 
 # ADC Synchronator Parameters
 
 | Parameter     | Data Type  | Description                                        | Example   |
 |---------------|------------|----------------------------------------------------|-----------|
-| 'sync_source' | Dictionary | Information of the source (generator) for the test | [See below](https://github.com/FrancoCalan/roach_tools/wiki/Config-File-Parameters#synchronization-source-information-dictionary-sync_source)|
+| 'sync_source' | Dictionary | Information of the source (generator) for the test | Same as for (ADC5G calibration)[https://github.com/FrancoCalan/roach_tools/wiki/Config-File-Parameters#calibration-source-information-dictionary-cal_source]|
 
-### Synchronization Source Information Dictionary (sync_source)
-The sync_source dictionary contains the information to automatically set the source for the synchronization test.
 
-| Key          | Value Data Type | Description                                          | Example |
-|--------------|-----------------|------------------------------------------------------|---------|
-| 'type'       | String          | Generator type (defines the communication protocol)* | 'visa'  |
-| 'connection' | String          | Visa connection  information string                  | 'TCPIP::192.168.1.39::INSTR' |
-| 'def_freq'   | Integer         | Frequency in MHz to set the source for synchronization test | 10 |
-| 'def_power'  | Integer         | Power in dBm to set the source for synchronization test     | -3 |
 
-*. Currently implemented: 'visa' (standard visa protocol), and 'anritsu' protocol.
 
 # Kestfilt Parameters
 
