@@ -108,6 +108,13 @@ The cal_source dictionary contains the information to automatically set the sour
 |---------------|------------|----------------------------------------------------|-----------|
 | 'sync_source' | Dictionary | Information of the source (generator) for the test | Same as for [ADC5G calibration](https://github.com/FrancoCalan/roach_tools/wiki/Config-File-Parameters#calibration-source-information-dictionary-cal_source)|
 
+# DRAM Spectrogram Parameters
+| Parameter       | Data Type  | Description                                        | Example   |
+|-----------------|------------|----------------------------------------------------|-----------|
+| 'specgram_info' | Dictionary | Information of the DRAM memory and the spectrogram data saved in it | [See below](https://github.com/FrancoCalan/roach_tools/wiki/Config-File-Parameters#calibration-source-information-dictionary-cal_source)|
+
+### DRAM Spectrogram Information Dictionary (specgram_info) 
+
 # Kestfilt Parameters
 
 | Parameter      | Data Type  | Description | Example |
