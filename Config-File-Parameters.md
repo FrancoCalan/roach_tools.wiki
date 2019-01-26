@@ -89,7 +89,7 @@ The sync_source dictionary contains the information to automatically set the sou
 ``` python
 conv_info_chnl = {'addr_width' : 10,
                   'word_width' : 32,
-                  'data_type'  : '>u4',
+                  'data_type'  : '>i4',
                   'bram_list'  : ['dout_chnl_real2', 'dout_chnl_imag2']}
 ```
 
