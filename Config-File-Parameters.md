@@ -42,10 +42,10 @@ The spec_info parameter must be a dictionary with the information of the brams c
 | 'addr_width'  | Integer            | brams address width in bits                       | 9       |
 | 'word_width'  | Integer            | brams word width in bits                          | 64      |
 | 'data_type'   | String             | datatype of spectral data in brams (Numpy format) | '>u8    |
-| 'acc_len_reg' | String             | Name of the FPGA register with the accumulation length information | 'acc_len'|
+| 'acc_len_reg' | String             | Name of the FPGA register with the accumulation length number | 'acc_len' |
 | 'bram_list2d' | List               | List of list of bram names in model. Inner list correspond to interleaved data from same spectrum | [ ['dout0_0', 'dout0_1', 'dout0_2', 'dout0_3'], ['dout1_0', 'dout1_1', 'dout1_2', 'dout1_3'] ] |
 
-All the information should be contained in a single dictionary, so the spec_info parameter should look like this in the config file:
+For more information on Numpy datatype strings see [here](https://docs.scipy.org/doc/numpy/reference/arrays.dtypes.html). All the information should be contained in a single dictionary, so the spec_info parameter should look like this in the config file:
 
 ```python
 spec_info = {'addr_width'   : 9,
@@ -56,6 +56,7 @@ spec_info = {'addr_width'   : 9,
              [['dout0_0', 'dout0_1', 'dout0_2', 'dout0_3'],
               ['dout1_0', 'dout1_1', 'dout1_2', 'dout1_3']]}
 ```
+The spectra_animator script assumes you implement accumulation controlled by an acc_len register, if that is not your case, you'll have to implement your own spectrometer script.
 
 # ADC Synchronator Parameters
 
