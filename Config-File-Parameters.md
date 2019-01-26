@@ -24,7 +24,7 @@
 
 | Parameter    | Data Type | Description                                 | Example                  |
 |--------------|-----------|---------------------------------------------|--------------------------|
-| snapshots    | List      | Snapshot block namesin the model            | ['adcsnap0', 'adcsnap1'] |
+| snapshots    | List      | Snapshot block names in the model            | ['adcsnap0', 'adcsnap1'] |
 | snap_samples | Integer   | Number of samples from the snapshot to plot | 256                      |
 
 # Spectrometer Parameters
