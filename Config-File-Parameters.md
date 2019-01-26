@@ -4,7 +4,8 @@
 3. [Spectrometer Parameters](https://github.com/FrancoCalan/roach_tools/wiki/Config-File-Parameters#spectrometer-parameters)
 4. [ADC5G Calibration Parameters](https://github.com/FrancoCalan/roach_tools/wiki/Config-File-Parameters#adc5g-calibration-parameters)
 5. [ADC Synchronator Parameters](https://github.com/FrancoCalan/roach_tools/wiki/Config-File-Parameters#adc-synchronator-parameters)
-6. [Kestfilt Parameters](https://github.com/FrancoCalan/roach_tools/wiki/Config-File-Parameters#kestfilt-parameters)
+6. [DRAM Spectrogram Parameter](https://github.com/FrancoCalan/roach_tools/wiki/Config-File-Parameters#dram-spectrogram-parameters) 
+8. [Kestfilt Parameters](https://github.com/FrancoCalan/roach_tools/wiki/Config-File-Parameters#kestfilt-parameters)
 
 # Basic Parameters
 
