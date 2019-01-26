@@ -49,7 +49,7 @@ For more information on Numpy datatype strings see [here](https://docs.scipy.org
 
 ```python
 spec_info = {'addr_width'   : 9,
-             'data_width'   : 64,
+             'word_width'   : 64,
              'data_type'    : '>u8',
              'acc_len_reg'  : 'acc_len',
              'bram_list2d'  :
@@ -88,32 +88,32 @@ The sync_source dictionary contains the information to automatically set the sou
 ### conv_info_chnl example
 ``` python
 conv_info_chnl = {'addr_width' : 10,
-                  'data_width' : 32,
-                  'data_type'  : 'i',
+                  'word_width' : 32,
+                  'data_type'  : '>u4',
                   'bram_list'  : ['dout_chnl_real2', 'dout_chnl_imag2']}
 ```
 
 ### conv_info_max example
 ``` python
 conv_info_max  = {'addr_width' : 10,
-                  'data_width' : 64,
-                  'data_type'  : 'u',
+                  'word_width' : 64,
+                  'data_type'  : '>u8',
                   'bram_name'  : 'dout_chnl_max'}
 ```
 
 ### conv_info_mean example
 ``` python
 conv_info_mean = {'addr_width' : 10,
-                  'data_width' : 64,
-                  'data_type'  : 'u',
+                  'word_width' : 64,
+                  'data_type'  : '>u8',
                   'bram_name'  : 'dout_chnl_mean'}
 ```
 
 ### inst_chnl_info example
 ``` python
 inst_chnl_info = {'addr_width'   : 10,
-                  'data_width'   : 32,
-                  'data_type'    : 'i',
+                  'word_width'   : 32,
+                  'data_type'    : '>i4',
                   'bram_list2d'  : [['dout_chnl_real0', 'dout_chnl_imag0'],
                                     ['dout_chnl_real1', 'dout_chnl_imag1']]}
 ```
