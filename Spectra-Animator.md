@@ -8,7 +8,7 @@
 
 | Parameter   | Data Type  | Description                                                       | Example            |
 |-------------|------------|-------------------------------------------------------------------|--------------------|
-| plot_titles | List       | Titles for the plots (the number must match with spectra to plot) | ['ZDOK0', 'ZDOK1'] |
+| plot_titles | List       | Titles for the plots                                              | ['ZDOK0', 'ZDOK1'] |
 | spec_info   | Dictionary | Information of the brams containing the spectral power data. [See below](https://github.com/FrancoCalan/roach_tools/wiki/Config-File-Parameters#spectrometer-information-dictionary-spec_info) | [See below](https://github.com/FrancoCalan/roach_tools/wiki/Config-File-Parameters#spectrometer-information-dictionary-spec_info) |
 
 ### Spectrometer Information Dictionary (spec_info)
