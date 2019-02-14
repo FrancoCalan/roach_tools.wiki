@@ -9,7 +9,7 @@
 | Parameter   | Data Type  | Description                                                       | Example            |
 |-------------|------------|-------------------------------------------------------------------|--------------------|
 | plot_titles | List       | Titles for the plots                                              | ['ZDOK0', 'ZDOK1'] |
-| spec_info   | Dictionary | Information of the brams containing the spectral power data. [See below](https://github.com/FrancoCalan/roach_tools/wiki/Config-File-Parameters#spectrometer-information-dictionary-spec_info) | [See below](https://github.com/FrancoCalan/roach_tools/wiki/Config-File-Parameters#spectrometer-information-dictionary-spec_info) |
+| spec_info   | Dictionary | Information of the brams containing the spectral power data. [See below](https://github.com/FrancoCalan/roach_tools/wiki/Spectra-Animator#spectrometer-information-dictionary-spec_info) | [See below](https://github.com/FrancoCalan/roach_tools/wiki/Spectra-Animator#spectrometer-information-dictionary-spec_info) |
 
 ### Spectrometer Information Dictionary (spec_info)
 The spec_info parameter must be a dictionary with the information of the brams containing the spectra data. The dictionary format is the same as for the CalanFpga's get_bram_list2d_data() function with the added 'acc_len_reg' entry:
