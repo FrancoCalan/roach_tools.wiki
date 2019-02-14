@@ -33,5 +33,5 @@ spec_info = {'addr_width'   : 9,
              [['dout0_0', 'dout0_1', 'dout0_2', 'dout0_3'],
               ['dout1_0', 'dout1_1', 'dout1_2', 'dout1_3']]}
 ```
-The spectra_animator.py script assumes you implement accumulation controlled by an acc_len register, if that is not your case, you'll have to implement your own spectrometer script.
+The `spectra_animator.py` script assumes you implement accumulation controlled by an acc_len register, if that is not your case, you'll have to implement your own spectrometer script.
 
