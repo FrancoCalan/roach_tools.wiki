@@ -1,6 +1,6 @@
 **Description**: Continuously plot the snapshot data read from a snapshot block.
 
-**Model/BOF/configuration script examples**: [ROACH1](https://github.com/FrancoCalan/simulink_models/tree/master/Snapshots/ROACH1), [ROACH2](https://github.com/FrancoCalan/simulink_models/tree/master/Snapshots/ROACH2)
+**Model/BOF/configuration script examples**: [link](https://github.com/FrancoCalan/simulink_models/tree/master/Snapshots)
 
 **Terminal Command**: `snapshot_animator.py snap_config`
 
