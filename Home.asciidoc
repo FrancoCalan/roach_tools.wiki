@@ -5,3 +5,5 @@ roach_tools is part of Calan Digital, the digital group of the Milimeter-Wave La
 https://sites.google.com/site/calandigital/
 
 In this wiki we'll focus solely in information for the roach_tool package.
+
+See the sidebar for information in the different scripts and configuration options for roach_tools.
