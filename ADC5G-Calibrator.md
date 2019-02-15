@@ -8,8 +8,8 @@
 
 | Parameter      | Data Type  | Description                                                  | Example        |
 |----------------|------------|--------------------------------------------------------------|----------------|
-| snapshots_info | List       | Information of the snapshot blocks in the model              | [See below](https://github.com/FrancoCalan/roach_tools/wiki/Config-File-Parameters#snapshots_info) |
-| cal_source     | Dictionary | Information of the source (generator) used to generate the calibration tone | [See below](https://github.com/FrancoCalan/roach_tools/wiki/Config-File-Parameters#calibration-source-information-dictionary-cal_source)|
+| snapshots_info | List       | Information of the snapshot blocks in the model              | [See below](https://github.com/FrancoCalan/roach_tools/wiki/ADC5G-Calibrator#snapshots_info) |
+| cal_source     | Dictionary | Information of the source (generator) used to generate the calibration tone | [See below](https://github.com/FrancoCalan/roach_tools/wiki/ADC5G-Calibrator#snapshots_info)|
 | do_mmcm        | Boolean    | Perform MMCM calibration*                                    | True           |
 | do_ogp         | Boolean    | Perform OGP calibration                                      | True           |
 | do_inl         | Boolean    | Perform INL calibration                                      | True           |
