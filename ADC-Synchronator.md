@@ -5,3 +5,9 @@
 **Terminal Command**: `adc_synchronator.py adc_sync_config`
 
 **Parameters Table**:
+
+# ADC Synchronator Parameters
+
+| Parameter     | Data Type  | Description                                        | Example   |
+|---------------|------------|----------------------------------------------------|-----------|
+| 'sync_source' | Dictionary | Information of the source (generator) for the test | Same as for [ADC5G calibration](https://github.com/FrancoCalan/roach_tools/wiki/ADC5G-Calibrator#calibration-source-information-dictionary-cal_source)|
