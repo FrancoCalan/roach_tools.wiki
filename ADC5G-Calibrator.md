@@ -46,4 +46,4 @@ The cal_source dictionary contains the information to automatically set the sour
 | 'def_freq'   | Integer         | Frequency in MHz to set the source for the calibration | 10 |
 | 'def_power'  | Integer         | Power in dBm to set the source for the calibration     | -3 |
 
-*. Currently implemented: 'visa' (standard visa protocol), and 'anritsu' protocol.
+*. Currently implemented: 'visa' (standard visa protocol), and 'anritsu' protocol. Use 'sim' to manually control the generator.
