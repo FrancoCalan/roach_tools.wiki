@@ -8,7 +8,7 @@
 
 | Parameter       | Data Type  | Description                                        | Example   |
 |-----------------|------------|----------------------------------------------------|-----------|
-| 'specgram_info' | Dictionary | Information of the DRAM memory and the spectrogram data saved in it | [See below](https://github.com/FrancoCalan/roach_tools/wiki/Config-File-Parameters#dram-spectrogram-information-dictionary-specgram_info)|
+| 'specgram_info' | Dictionary | Information of the DRAM memory and the spectrogram data saved in it | [See below](https://github.com/FrancoCalan/roach_tools/wiki/DRAM-Spectrogram#dram-spectrogram-information-dictionary-specgram_info)|
 
 ### DRAM Spectrogram Information Dictionary (specgram_info) 
 | Key           | Value Data Type    | Value Description                                      | Example |
