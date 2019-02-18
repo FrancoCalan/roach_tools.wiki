@@ -10,4 +10,3 @@
 |--------------|-----------|---------------------------------------------|--------------------------|
 | snapshots    | List      | Snapshot block names in the model           | ['adcsnap0', 'adcsnap1'] |
 | snap_samples | Integer   | Number of samples from the snapshot to plot | 256                      |
-
