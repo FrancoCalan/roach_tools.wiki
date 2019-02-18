@@ -10,7 +10,7 @@ Table of basic parameters for a configuration script:
 | boffile    | String    | Filepath of the .bof to upload/program                       | 'folder/model.bof' |
 | set_regs   | List      | Dictionaries with the names and the values of the registers to set at startup. Must use the 'name' and 'val' keys respectively | [{'name' : 'snap_trig', 'val' : 1}] |
 | reset_regs | List      |  Names of the registers to reset (->1->0) at startup         | ['cnt_rst']        |
-| bw         | Integer   | Bandwidth used for plotting/simulation purposes              | 1000               |
+| bw         | Integer   | Optional. Bandwidth used for plotting/simulation purposes. Must be 2*sampling_frequency | 1000 |
 
 Configuration Sricpt example:
 
