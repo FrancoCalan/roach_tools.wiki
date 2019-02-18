@@ -1,4 +1,4 @@
-**Description**: Continuously plot the snapshot data read from a snapshot block.
+**Description**: Continuously plots the snapshot data read from a snapshot block.
 
 **Model/BOF/configuration script examples**: [link](https://github.com/FrancoCalan/simulink_models/tree/master/Snapshots)
 
