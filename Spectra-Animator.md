@@ -1,4 +1,4 @@
-**Description**: Continuously plot spectral data saved in bram blocks.
+**Description**: Continuously plots spectral data saved in bram blocks.
 
 **Model/BOF/configuration script examples**: [link](https://github.com/FrancoCalan/simulink_models/tree/master/Spectrometers)
 
