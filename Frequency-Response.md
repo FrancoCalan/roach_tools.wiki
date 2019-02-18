@@ -8,7 +8,7 @@
 
 | Key         | Value Data | Value Description                                  | Example |
 |-------------|------------|----------------------------------------------------|---------|
-| test_source | Dictionary | Information of the source (generator) for the test | Same as for [ADC5G calibration](https://github.com/FrancoCalan/roach_tools/wiki/Config-File-Parameters#calibration-source-information-dictionary-cal_source)|
+| test_source | Dictionary | Information of the source (generator) for the test | Same as for [ADC5G calibration](https://github.com/FrancoCalan/roach_tools/wiki/ADC5G-Calibrator#calibration-source-information-dictionary-cal_source)|
 | chnl_step   | Integer    | Frequency step in number of channels used to compute the transfer function | 10 |
 | datadir     | String     | Folder name where to save the results (is created if doesn't exist) | 'transfer_function' |
 | pause_time  | Float      | Time in seconds to wait between frequency changes. Use longer waits for slow changing sources | 0.1 |
